@@ -6,7 +6,7 @@ Este repositório contém um projeto simples em Java para demonstrar e praticar 
 
 A hierarquia de classes do projeto é a seguinte:
 
-![Diagrama de Classes](https://i.imgur.com/your-image-url.png)
+![Diagrama de Classes](diagrama.PNG)
 
 
 ### Conceitos Demonstrados
